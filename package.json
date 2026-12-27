@@ -1,0 +1,22 @@
+{
+  "name": "openuniverse-community",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Share a project on OpenUniverse: one JSON file, one pull request.",
+  "type": "module",
+  "homepage": "https://oniverse.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flowith-ai/openuniverse-community.git"
+  },
+  "license": "Apache-2.0",
+  "bin": {
+    "openuniverse": "openuniverse.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

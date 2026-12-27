@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Share a project
+    url: https://oniverse.ai/#submit
+    about: The form writes the file and opens the pull request for you.

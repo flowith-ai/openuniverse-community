@@ -1,0 +1,27 @@
+name: Check submissions
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+      # A pull request is checked out merged: its first parent is what it is merged into.
+      - run: NEW="$(git diff --name-status --no-renames --diff-filter=AM HEAD^1 HEAD)" npm test
+        if: github.event_name == 'pull_request'
+      - run: npm test
+        if: github.event_name == 'push'
