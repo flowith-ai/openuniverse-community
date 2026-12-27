@@ -10,6 +10,10 @@
     "url": "git+https://github.com/flowith-ai/openuniverse-community.git"
   },
   "license": "Apache-2.0",
+  "files": [
+    "openuniverse.mjs",
+    "scripts"
+  ],
   "bin": {
     "openuniverse": "openuniverse.mjs"
   },
