@@ -1,0 +1,23 @@
+{
+  "$schema": "https://oniverse.ai/submit.schema.json",
+  "id": "died-here-the-shifting-hall",
+  "title": "Died Here: The Shifting Hall",
+  "creator": "Quang Trung Nguyen",
+  "url": "https://diedhere-ak6.pages.dev/play?daily=1",
+  "cover": "https://diedhere-ak6.pages.dev/assets/img/shifting-hall-2.jpg",
+  "description": "Watch your ghost in the second hall. It repeats the jump that got you through the first, but the gap has moved. The replay turns a successful run into a misleading hint. Try to collect all three stars on today's course.",
+  "category": "Games",
+  "tags": [
+    "platformer",
+    "daily challenge",
+    "ghost replay"
+  ],
+  "tools": [
+    "JavaScript",
+    "Canvas 2D"
+  ],
+  "madeWith": "Codex",
+  "via": "agent",
+  "agent": "Codex",
+  "consent": true
+}
